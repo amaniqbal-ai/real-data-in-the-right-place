@@ -1,0 +1,214 @@
+{
+  "run_name": "plantdoc_collapse_v2",
+  "seed": 2026,
+  "plantdoc_zip_urls": [
+    "https://codeload.github.com/pratikkayal/PlantDoc-Dataset/zip/refs/heads/master",
+    "https://codeload.github.com/pratikkayal/PlantDoc-Dataset/zip/refs/heads/main"
+  ],
+  "plantdoc_targets": [
+    "Corn rust leaf",
+    "Tomato leaf yellow virus",
+    "grape leaf black rot",
+    "Squash Powdery mildew leaf",
+    "Apple rust leaf"
+  ],
+  "dataset2": {
+    "enabled": true,
+    "name": "plantvillage",
+    "zip_urls": [
+      "https://codeload.github.com/spMohanty/PlantVillage-Dataset/zip/refs/heads/master",
+      "https://codeload.github.com/spMohanty/PlantVillage-Dataset/zip/refs/heads/main"
+    ],
+    "image_root": "raw/color/",
+    "per_class_cap": 120,
+    "n_targets": 5
+  },
+  "min_class_total": 5,
+  "split": {
+    "test": 0.2,
+    "val": 0.1
+  },
+  "replicates": 3,
+  "dedup": {
+    "dhash_max_dist": 6,
+    "thumb_min_corr": 0.97
+  },
+  "budget": 30,
+  "n_per_class": 100,
+  "generations": 5,
+  "anchor_sweep": [
+    5,
+    10,
+    20
+  ],
+  "main_arms": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "NR",
+    "ACC"
+  ],
+  "extra_generator_arms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "dataset2_arms": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "NR"
+  ],
+  "top_k": 3,
+  "force_generators": [
+    "sd15",
+    "rv51",
+    "sd21b"
+  ],
+  "generator_candidates": [
+    {
+      "name": "sd15",
+      "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "family": "sd",
+      "resolution": 512
+    },
+    {
+      "name": "rv51",
+      "repo": "SG161222/Realistic_Vision_V5.1_noVAE",
+      "family": "sd",
+      "resolution": 512
+    },
+    {
+      "name": "ds8",
+      "repo": "Lykon/dreamshaper-8",
+      "family": "sd",
+      "resolution": 512
+    },
+    {
+      "name": "sd21b",
+      "repo": [
+        "stabilityai/stable-diffusion-2-1-base",
+        "sd-legacy/stable-diffusion-2-1-base",
+        "Manojb/stable-diffusion-2-1-base"
+      ],
+      "family": "sd",
+      "resolution": 512
+    },
+    {
+      "name": "sdxl",
+      "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+      "family": "sdxl",
+      "resolution": 1024
+    },
+    {
+      "name": "rvxl4",
+      "repo": "SG161222/RealVisXL_V4.0",
+      "family": "sdxl",
+      "resolution": 1024
+    },
+    {
+      "name": "dsxl",
+      "repo": "Lykon/dreamshaper-xl-1-0",
+      "family": "sdxl",
+      "resolution": 1024
+    }
+  ],
+  "fallback_vae": {
+    "sd": "stabilityai/sd-vae-ft-mse",
+    "sdxl": "madebyollin/sdxl-vae-fp16-fix"
+  },
+  "lora": {
+    "steps": 1200,
+    "batch": 4,
+    "lr": 0.0001,
+    "rank": 16,
+    "alpha": 16,
+    "ckpt_every": 300
+  },
+  "sample": {
+    "steps": 25,
+    "guidance": 7.0,
+    "batch": {
+      "sd": 8,
+      "sdxl": 4
+    }
+  },
+  "prompt_template": "a close-up macro photograph of a {name}, plant leaf surface, foliage, showing disease symptoms, natural daylight",
+  "negative_prompt": "fruit, apple fruit, berries, flower, whole tree, whole plant, hand, person, text, watermark, blurry, cartoon, drawing, painting, low quality",
+  "classifier": {
+    "backbones": {
+      "resnet50": {
+        "timm": "resnet50.a1_in1k",
+        "lr": 0.0005
+      },
+      "efficientnet_b0": {
+        "timm": "efficientnet_b0.ra_in1k",
+        "lr": 0.001
+      },
+      "vit_small": {
+        "timm": "vit_small_patch16_224.augreg_in21k_ft_in1k",
+        "lr": 0.0001
+      }
+    },
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "epochs": 40,
+    "batch": 64,
+    "weight_decay": 0.05,
+    "warmup_epochs": 2,
+    "label_smoothing": 0.1,
+    "img_cache": 256,
+    "crop": 224
+  },
+  "sweep_backbones": [
+    "resnet50"
+  ],
+  "screen_backbone": "resnet50",
+  "screen_seeds": [
+    0,
+    1,
+    2
+  ],
+  "metrics": {
+    "dino": "vit_small_patch14_dinov2.lvd142m",
+    "kid_subsets": 50,
+    "kid_subset_size": 100
+  },
+  "slots_per_gpu": 2,
+  "job_slots": {
+    "lora_sd": 1,
+    "lora_sdxl": 2,
+    "sample_sd": 1,
+    "sample_sdxl": 2,
+    "clf": 1,
+    "metrics": 1,
+    "realfeat": 1,
+    "gputest": 2
+  },
+  "cpu_jobs": 3,
+  "cpu_workers": 0,
+  "max_retries": 2,
+  "gpu_temp_pause": 90,
+  "monitor_every_s": 30,
+  "upload": {
+    "enabled": true,
+    "remote": "gdrive",
+    "folder": "PlantDoc_Collapse_Results",
+    "every_minutes": 10,
+    "include_lora": false
+  },
+  "rclone_url": "https://github.com/rclone/rclone/releases/download/v1.68.2/rclone-v1.68.2-windows-amd64.zip",
+  "bootstrap_iters": 1000,
+  "stop_after_screening": true,
+  "notify": {
+    "ntfy_server": "https://ntfy.sh",
+    "progress_every_min": 60,
+    "max_failure_msgs": 15
+  }
+}

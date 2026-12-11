@@ -1,0 +1,189 @@
+        4578  .gitignore
+         796  CITATION.cff
+        3887  README.md
+        6471  README_HF.md
+     1566683  data_distribution_for_SVM/test_mapping.txt
+     1303399  data_distribution_for_SVM/train_mapping.txt
+        1517  generate_data_for_SVM.py
+         455  generate_lmdb.sh
+         113  generate_mapstring.py
+        2111  generated_for_paper/generate.py
+      398600  generated_for_paper/img_0_color.eps
+      398600  generated_for_paper/img_0_grayscale.eps
+      398600  generated_for_paper/img_0_segmented.eps
+      398600  generated_for_paper/img_10_color.eps
+      398600  generated_for_paper/img_10_grayscale.eps
+      398600  generated_for_paper/img_10_segmented.eps
+      398600  generated_for_paper/img_11_color.eps
+      398600  generated_for_paper/img_11_grayscale.eps
+      398600  generated_for_paper/img_11_segmented.eps
+      398600  generated_for_paper/img_12_color.eps
+      398600  generated_for_paper/img_12_grayscale.eps
+      398600  generated_for_paper/img_12_segmented.eps
+      398600  generated_for_paper/img_13_color.eps
+      398600  generated_for_paper/img_13_grayscale.eps
+      398600  generated_for_paper/img_13_segmented.eps
+      398600  generated_for_paper/img_14_color.eps
+      398600  generated_for_paper/img_14_grayscale.eps
+      398600  generated_for_paper/img_14_segmented.eps
+      398600  generated_for_paper/img_15_color.eps
+      398600  generated_for_paper/img_15_grayscale.eps
+      398600  generated_for_paper/img_15_segmented.eps
+      398600  generated_for_paper/img_16_color.eps
+      398600  generated_for_paper/img_16_grayscale.eps
+      398600  generated_for_paper/img_16_segmented.eps
+      398600  generated_for_paper/img_17_color.eps
+      398600  generated_for_paper/img_17_grayscale.eps
+      398600  generated_for_paper/img_17_segmented.eps
+      398600  generated_for_paper/img_18_color.eps
+      398600  generated_for_paper/img_18_grayscale.eps
+      398600  generated_for_paper/img_18_segmented.eps
+      398600  generated_for_paper/img_19_color.eps
+      398600  generated_for_paper/img_19_grayscale.eps
+      398600  generated_for_paper/img_19_segmented.eps
+      398600  generated_for_paper/img_1_color.eps
+      398600  generated_for_paper/img_1_grayscale.eps
+      398600  generated_for_paper/img_1_segmented.eps
+      398600  generated_for_paper/img_2_color.eps
+      398600  generated_for_paper/img_2_grayscale.eps
+      398600  generated_for_paper/img_2_segmented.eps
+      398600  generated_for_paper/img_3_color.eps
+      398600  generated_for_paper/img_3_grayscale.eps
+      398600  generated_for_paper/img_3_segmented.eps
+      398600  generated_for_paper/img_4_color.eps
+      398600  generated_for_paper/img_4_grayscale.eps
+      398600  generated_for_paper/img_4_segmented.eps
+      398600  generated_for_paper/img_5_color.eps
+      398600  generated_for_paper/img_5_grayscale.eps
+      398600  generated_for_paper/img_5_segmented.eps
+      398600  generated_for_paper/img_6_color.eps
+      398600  generated_for_paper/img_6_grayscale.eps
+      398600  generated_for_paper/img_6_segmented.eps
+      398600  generated_for_paper/img_7_color.eps
+      398600  generated_for_paper/img_7_grayscale.eps
+      398600  generated_for_paper/img_7_segmented.eps
+      398600  generated_for_paper/img_8_color.eps
+      398600  generated_for_paper/img_8_grayscale.eps
+      398600  generated_for_paper/img_8_segmented.eps
+      398600  generated_for_paper/img_9_color.eps
+      398600  generated_for_paper/img_9_grayscale.eps
+      398600  generated_for_paper/img_9_segmented.eps
+     2429879  leaf-map.json
+      975236  leaf_grouping/Google Leaf Counts.zip
+         683  leaf_grouping/aggregate_map.py
+         786  leaf_grouping/create_map.py
+       17912  leaf_grouping/filtered_leafmaps/Apple_Frogeye Spot.csv
+       18323  leaf_grouping/filtered_leafmaps/Apple___Apple_scab.csv
+        8542  leaf_grouping/filtered_leafmaps/Apple___Cedar_apple_rust.csv
+       41992  leaf_grouping/filtered_leafmaps/Apple___healthy.csv
+       38252  leaf_grouping/filtered_leafmaps/Blueberry___healthy.csv
+       31389  leaf_grouping/filtered_leafmaps/Cherry_(including_sour)___Powdery_mildew.csv
+       21432  leaf_grouping/filtered_leafmaps/Cherry_(including_sour)___healthy.csv
+       34990  leaf_grouping/filtered_leafmaps/Grape___Black_rot.csv
+       42494  leaf_grouping/filtered_leafmaps/Grape___Esca_(Black_Measles).csv
+       35098  leaf_grouping/filtered_leafmaps/Grape___Leaf_blight_(Isariopsis_Leaf_Spot).csv
+      190361  leaf_grouping/filtered_leafmaps/Orange___Haunglongbing_(Citrus_greening).csv
+       74195  leaf_grouping/filtered_leafmaps/Peach___Bacterial_spot.csv
+       10071  leaf_grouping/filtered_leafmaps/Peach___healthy.csv
+       31378  leaf_grouping/filtered_leafmaps/Pepper,_bell___Bacterial_spot.csv
+       37423  leaf_grouping/filtered_leafmaps/Pepper,_bell___healthy.csv
+       30590  leaf_grouping/filtered_leafmaps/Potato___Early_blight.csv
+       25590  leaf_grouping/filtered_leafmaps/Potato___Late_blight.csv
+        3786  leaf_grouping/filtered_leafmaps/Potato___healthy.csv
+        9969  leaf_grouping/filtered_leafmaps/Raspberry___healthy.csv
+      131961  leaf_grouping/filtered_leafmaps/Soybean___healthy.csv
+       23986  leaf_grouping/filtered_leafmaps/Strawberry___Leaf_scorch.csv
+       11454  leaf_grouping/filtered_leafmaps/Strawberry___healthy.csv
+       73802  leaf_grouping/filtered_leafmaps/Tomato___Bacterial_spot.csv
+       29637  leaf_grouping/filtered_leafmaps/Tomato___Early_blight.csv
+       27190  leaf_grouping/filtered_leafmaps/Tomato___Late_blight.csv
+       30054  leaf_grouping/filtered_leafmaps/Tomato___Leaf_Mold.csv
+       29590  leaf_grouping/filtered_leafmaps/Tomato___Septoria_leaf_spot.csv
+       54898  leaf_grouping/filtered_leafmaps/Tomato___Spider_mites Two-spotted_spider_mite.csv
+       40306  leaf_grouping/filtered_leafmaps/Tomato___Target_Spot.csv
+       83262  leaf_grouping/filtered_leafmaps/Tomato___Tomato_Yellow_Leaf_Curl_Virus.csv
+       25590  leaf_grouping/filtered_leafmaps/Tomato___healthy.csv
+     2429879  leaf_grouping/leaf-map.json
+       98642  leaf_grouping/leaf_maps/Apple Leaf Counts.xlsx
+        8542  leaf_grouping/leaf_maps/Apple_Cedar Apple Rust.csv
+       17912  leaf_grouping/leaf_maps/Apple_Frogeye Spot.csv
+       41992  leaf_grouping/leaf_maps/Apple_Healthy.csv
+       18323  leaf_grouping/leaf_maps/Apple_Scab.csv
+       58410  leaf_grouping/leaf_maps/Blueberry Leaf Counts.xlsx
+       38252  leaf_grouping/leaf_maps/Blueberry_Healthy.csv
+       79771  leaf_grouping/leaf_maps/Cherry Leaf Counts.xlsx
+       21432  leaf_grouping/leaf_maps/Cherry_Healthy.csv
+       31389  leaf_grouping/leaf_maps/Cherry_Powdery Mildew.csv
+      153857  leaf_grouping/leaf_maps/Citrus Leaf Counts.xlsx
+       79517  leaf_grouping/leaf_maps/Citrus_Citrus Greening June.csv
+       97378  leaf_grouping/leaf_maps/Citrus_Citrus Greening Oct..csv
+      119718  leaf_grouping/leaf_maps/Grape Leaf Counts.xlsx
+       42494  leaf_grouping/leaf_maps/Grape_Black Measles Fungus.csv
+       34990  leaf_grouping/leaf_maps/Grape_Black Rot Fungus.csv
+       35098  leaf_grouping/leaf_maps/Grape_Leaf Blight Fungus.csv
+       80316  leaf_grouping/leaf_maps/Peach Leaf Counts.xlsx
+       74195  leaf_grouping/leaf_maps/Peach_Bacterial Spot.csv
+       10071  leaf_grouping/leaf_maps/Peach_Healthy.csv
+       84112  leaf_grouping/leaf_maps/Pepper Leaf Counts.xlsx
+       12646  leaf_grouping/leaf_maps/Pepper_Bac spot NREC.csv
+       16987  leaf_grouping/leaf_maps/Pepper_Bacterial Spot JR.csv
+       37423  leaf_grouping/leaf_maps/Pepper_Healthy.csv
+       89454  leaf_grouping/leaf_maps/Potato Leaf Counts.xlsx
+       30590  leaf_grouping/leaf_maps/Potato_Early Blight Fungus.csv
+        3786  leaf_grouping/leaf_maps/Potato_Healthy Potato.csv
+       25590  leaf_grouping/leaf_maps/Potato_Late Blight Fungus.csv
+       45852  leaf_grouping/leaf_maps/Raspberry Leaf Counts.xlsx
+        9969  leaf_grouping/leaf_maps/Raspberry_Sheet1.csv
+      118074  leaf_grouping/leaf_maps/Soy Leaf Counts.xlsx
+      131961  leaf_grouping/leaf_maps/Soy_Sheet1.csv
+       62829  leaf_grouping/leaf_maps/Strawberry Leaf Counts.xlsx
+       11454  leaf_grouping/leaf_maps/Strawberry_Healthy.csv
+       23986  leaf_grouping/leaf_maps/Strawberry_Scorch.csv
+      319145  leaf_grouping/leaf_maps/Tomato Leaf Counts.xlsx
+       73802  leaf_grouping/leaf_maps/Tomato_Bacterial Spot Bacteria.csv
+       29637  leaf_grouping/leaf_maps/Tomato_Early Blight Fungus.csv
+       25590  leaf_grouping/leaf_maps/Tomato_Healthy.csv
+       27190  leaf_grouping/leaf_maps/Tomato_Late Blight Water Mold.csv
+       30054  leaf_grouping/leaf_maps/Tomato_Leaf Mold Fungus.csv
+       29590  leaf_grouping/leaf_maps/Tomato_Septoria Leaf Spot Fungus.csv
+       54898  leaf_grouping/leaf_maps/Tomato_Spider Mite Damage Insect.csv
+       40306  leaf_grouping/leaf_maps/Tomato_Target Spot Bacteria.csv
+       83262  leaf_grouping/leaf_maps/Tomato_YLCV Virus.csv
+       12556  logs/slurm-476480.out
+       12359  logs/slurm-476481.out
+       12749  logs/slurm-476482.out
+       12547  logs/slurm-476483.out
+       12895  logs/slurm-476484.out
+       12615  logs/slurm-476485.out
+       12754  logs/slurm-476486.out
+       12408  logs/slurm-476487.out
+       12391  logs/slurm-476488.out
+       11976  logs/slurm-476489.out
+       12669  logs/slurm-476490.out
+       12497  logs/slurm-476491.out
+       12495  logs/slurm-476492.out
+       12255  logs/slurm-476493.out
+        9088  logs/slurm-476494.out
+        7949  plant_village.py
+         280  scripts/_generate_data.sh
+         561  scripts/generate_data_color-20-80.sh
+         561  scripts/generate_data_color-40-60.sh
+         561  scripts/generate_data_color-50-50.sh
+         561  scripts/generate_data_color-60-40.sh
+         561  scripts/generate_data_color-80-20.sh
+         581  scripts/generate_data_grayscale-20-80.sh
+         581  scripts/generate_data_grayscale-40-60.sh
+         581  scripts/generate_data_grayscale-50-50.sh
+         581  scripts/generate_data_grayscale-60-40.sh
+         581  scripts/generate_data_grayscale-80-20.sh
+         581  scripts/generate_data_segmented-20-80.sh
+         581  scripts/generate_data_segmented-40-60.sh
+         581  scripts/generate_data_segmented-50-50.sh
+         581  scripts/generate_data_segmented-60-40.sh
+         581  scripts/generate_data_segmented-80-20.sh
+          71  scripts/run_all.sh
+        4543  scripts/upload_to_hf.py
+           0  utils/__init__.py
+         138  utils/__init__.pyc
+       19553  utils/image_processor.py
+       13817  utils/image_processor.pyc

@@ -1,0 +1,76 @@
+===== plantdoc: linear mixed model, generations 2-5 (generation 1 is the shared starting point of the arms and is excluded to avoid counting the same runs several times); random intercept: replicate; variance components: target class, backbone =====
+                           Mixed Linear Model Regression Results
+============================================================================================
+Model:                         MixedLM             Dependent Variable:             recall   
+No. Observations:              3240                Method:                         REML     
+No. Groups:                    3                   Scale:                          0.0125   
+Min. group size:               1080                Log-Likelihood:                 2375.3660
+Max. group size:               1080                Converged:                      Yes      
+Mean group size:               1080.0                                                       
+--------------------------------------------------------------------------------------------
+                                                 Coef.  Std.Err.    z    P>|z| [0.025 0.975]
+--------------------------------------------------------------------------------------------
+Intercept                                         0.757    0.031  24.732 0.000  0.697  0.817
+C(arm, Treatment('B'))[T.A]                      -0.669    0.014 -49.097 0.000 -0.695 -0.642
+C(arm, Treatment('B'))[T.ACC]                     0.012    0.014   0.896 0.370 -0.014  0.039
+C(arm, Treatment('B'))[T.C]                      -0.002    0.014  -0.178 0.858 -0.029  0.024
+C(arm, Treatment('B'))[T.D]                      -0.685    0.014 -50.312 0.000 -0.712 -0.658
+C(arm, Treatment('B'))[T.NR]                     -0.471    0.014 -34.584 0.000 -0.498 -0.444
+C(generation)[T.3]                               -0.006    0.014  -0.454 0.650 -0.033  0.021
+C(generation)[T.4]                               -0.010    0.014  -0.705 0.481 -0.036  0.017
+C(generation)[T.5]                               -0.008    0.014  -0.591 0.554 -0.035  0.019
+C(arm, Treatment('B'))[T.A]:C(generation)[T.3]   -0.060    0.019  -3.116 0.002 -0.098 -0.022
+C(arm, Treatment('B'))[T.ACC]:C(generation)[T.3] -0.003    0.019  -0.138 0.890 -0.040  0.035
+C(arm, Treatment('B'))[T.C]:C(generation)[T.3]   -0.000    0.019  -0.008 0.994 -0.038  0.038
+C(arm, Treatment('B'))[T.D]:C(generation)[T.3]   -0.044    0.019  -2.292 0.022 -0.082 -0.006
+C(arm, Treatment('B'))[T.NR]:C(generation)[T.3]  -0.013    0.019  -0.680 0.496 -0.051  0.025
+C(arm, Treatment('B'))[T.A]:C(generation)[T.4]   -0.070    0.019  -3.642 0.000 -0.108 -0.032
+C(arm, Treatment('B'))[T.ACC]:C(generation)[T.4]  0.003    0.019   0.178 0.859 -0.034  0.041
+C(arm, Treatment('B'))[T.C]:C(generation)[T.4]    0.005    0.019   0.286 0.775 -0.032  0.043
+C(arm, Treatment('B'))[T.D]:C(generation)[T.4]   -0.058    0.019  -2.986 0.003 -0.095 -0.020
+C(arm, Treatment('B'))[T.NR]:C(generation)[T.4]   0.000    0.019   0.006 0.995 -0.038  0.038
+C(arm, Treatment('B'))[T.A]:C(generation)[T.5]   -0.080    0.019  -4.137 0.000 -0.117 -0.042
+C(arm, Treatment('B'))[T.ACC]:C(generation)[T.5]  0.000    0.019   0.010 0.992 -0.038  0.038
+C(arm, Treatment('B'))[T.C]:C(generation)[T.5]    0.002    0.019   0.108 0.914 -0.036  0.040
+C(arm, Treatment('B'))[T.D]:C(generation)[T.5]   -0.057    0.019  -2.950 0.003 -0.095 -0.019
+C(arm, Treatment('B'))[T.NR]:C(generation)[T.5]   0.005    0.019   0.260 0.795 -0.033  0.043
+backbone Var                                      0.001    0.004                            
+cls Var                                           0.011    0.039                            
+============================================================================================
+
+
+===== plantvillage: linear mixed model, generations 2-5 (generation 1 is the shared starting point of the arms and is excluded to avoid counting the same runs several times); random intercept: replicate; variance components: target class, backbone =====
+                           Mixed Linear Model Regression Results
+===========================================================================================
+Model:                        MixedLM             Dependent Variable:             recall   
+No. Observations:             2700                Method:                         REML     
+No. Groups:                   3                   Scale:                          0.0091   
+Min. group size:              900                 Log-Likelihood:                 2410.6779
+Max. group size:              900                 Converged:                      Yes      
+Mean group size:              900.0                                                        
+-------------------------------------------------------------------------------------------
+                                                Coef.  Std.Err.    z    P>|z| [0.025 0.975]
+-------------------------------------------------------------------------------------------
+Intercept                                        0.918    0.019  48.008 0.000  0.880  0.955
+C(arm, Treatment('B'))[T.A]                     -0.907    0.012 -78.191 0.000 -0.930 -0.884
+C(arm, Treatment('B'))[T.C]                     -0.002    0.012  -0.186 0.852 -0.025  0.021
+C(arm, Treatment('B'))[T.D]                     -0.906    0.012 -78.111 0.000 -0.929 -0.883
+C(arm, Treatment('B'))[T.NR]                    -0.807    0.012 -69.621 0.000 -0.830 -0.785
+C(generation)[T.3]                              -0.002    0.012  -0.133 0.894 -0.024  0.021
+C(generation)[T.4]                              -0.009    0.012  -0.798 0.425 -0.032  0.013
+C(generation)[T.5]                               0.002    0.012   0.186 0.852 -0.021  0.025
+C(arm, Treatment('B'))[T.A]:C(generation)[T.3]  -0.008    0.016  -0.470 0.638 -0.040  0.024
+C(arm, Treatment('B'))[T.C]:C(generation)[T.3]   0.007    0.016   0.433 0.665 -0.025  0.039
+C(arm, Treatment('B'))[T.D]:C(generation)[T.3]  -0.004    0.016  -0.226 0.821 -0.036  0.028
+C(arm, Treatment('B'))[T.NR]:C(generation)[T.3]  0.014    0.016   0.847 0.397 -0.018  0.046
+C(arm, Treatment('B'))[T.A]:C(generation)[T.4]  -0.002    0.016  -0.113 0.910 -0.034  0.030
+C(arm, Treatment('B'))[T.C]:C(generation)[T.4]   0.011    0.016   0.677 0.498 -0.021  0.043
+C(arm, Treatment('B'))[T.D]:C(generation)[T.4]   0.003    0.016   0.169 0.866 -0.029  0.035
+C(arm, Treatment('B'))[T.NR]:C(generation)[T.4]  0.004    0.016   0.226 0.821 -0.028  0.036
+C(arm, Treatment('B'))[T.A]:C(generation)[T.5]  -0.013    0.016  -0.790 0.429 -0.045  0.019
+C(arm, Treatment('B'))[T.C]:C(generation)[T.5]  -0.004    0.016  -0.245 0.807 -0.036  0.028
+C(arm, Treatment('B'))[T.D]:C(generation)[T.5]  -0.009    0.016  -0.546 0.585 -0.041  0.023
+C(arm, Treatment('B'))[T.NR]:C(generation)[T.5]  0.010    0.016   0.640 0.522 -0.022  0.043
+backbone Var                                     0.000    0.002                            
+cls Var                                          0.004    0.016                            
+===========================================================================================

@@ -1,0 +1,68 @@
+image,reason
+train/Blueberry leaf/blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg,exact copy of test/Blueberry leaf/blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg
+train/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,exact copy of test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg
+train/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg,exact copy of test/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg
+test/Corn Gray leaf spot/IMG_42231.jpg,same/near-same image appears with a different label: Corn Gray leaf spot | Corn leaf blight
+test/Corn leaf blight/2015070295153021.jpg,same/near-same image appears with a different label: Corn Gray leaf spot | Corn leaf blight
+test/Corn leaf blight/corn-gray-leaf-spot-f4.jpg,same/near-same image appears with a different label: Corn Gray leaf spot | Corn leaf blight
+test/Potato leaf early blight/backus-056-potato-blight.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight
+test/Potato leaf early blight/earlyblightpotato.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato Early blight leaf
+test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight
+test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight | Tomato leaf late blight
+test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight
+test/Tomato leaf bacterial spot/tomato_V8.jpg,same/near-same image appears with a different label: Tomato Septoria leaf spot | Tomato leaf bacterial spot
+train/Bell_pepper leaf spot/Septoria-leaf-spot.jpg,same/near-same image appears with a different label: Bell_pepper leaf spot | Tomato Septoria leaf spot
+train/Corn Gray leaf spot/2015070295153021.jpg,same/near-same image appears with a different label: Corn Gray leaf spot | Corn leaf blight
+train/Corn Gray leaf spot/corn-gray-leaf-spot-f4.jpg,same/near-same image appears with a different label: Corn Gray leaf spot | Corn leaf blight
+train/Corn Gray leaf spot/gls99-anamosa.jpg,same/near-same image appears with a different label: Corn Gray leaf spot | Corn leaf blight
+train/Corn leaf blight/IMG_42231.jpg,same/near-same image appears with a different label: Corn Gray leaf spot | Corn leaf blight
+train/Corn leaf blight/gls99-anamosa-400x334.jpg,same/near-same image appears with a different label: Corn Gray leaf spot | Corn leaf blight
+train/Potato leaf early blight/1421_0.jpeg?itok=FMtmgePj.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight
+train/Potato leaf early blight/14321627273_58d893c3e2_potato-plant.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight
+train/Potato leaf early blight/18028_1.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight
+train/Potato leaf early blight/2OBH_29_Gardening_early_blight.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato Early blight leaf
+train/Potato leaf early blight/36-early-blight-concentric-rings.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato Early blight leaf
+train/Potato leaf early blight/45035_1.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight
+train/Potato leaf early blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight | Tomato leaf late blight
+train/Potato leaf early blight/Blght.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato leaf late blight
+train/Potato leaf early blight/Early-Blight-Leaves-56a348bf3df78cf7727cb35e.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato leaf late blight
+train/Potato leaf early blight/IMG_9055.JPG.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato Septoria leaf spot
+train/Potato leaf early blight/backus-045-potato-blight.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato leaf late blight
+train/Potato leaf early blight/early-blight-closeup-NCSU.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato Early blight leaf
+train/Potato leaf early blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight
+train/Potato leaf late blight/14321627273_58d893c3e2_b.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight
+train/Potato leaf late blight/24064_1.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight
+train/Potato leaf late blight/IMG_5813-1024x768.jpg,same/near-same image appears with a different label: Potato leaf late blight | Tomato leaf late blight
+train/Potato leaf late blight/Jessore-potato-late-blight-8-2h2fdkl.jpg,same/near-same image appears with a different label: Potato leaf late blight | Tomato leaf late blight
+train/Potato leaf late blight/Late+blight+on+potato.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight
+train/Potato leaf late blight/Symptom_potato_late_blight.jpg,same/near-same image appears with a different label: Potato leaf late blight | Tomato Early blight leaf
+train/Potato leaf late blight/backus-056-potato-blight.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight
+train/Tomato Early blight leaf/126689-004-D622CD2F.jpg,same/near-same image appears with a different label: Potato leaf late blight | Tomato Early blight leaf
+train/Tomato Early blight leaf/EBTomato.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato Early blight leaf
+train/Tomato Early blight leaf/Early_Blight_of_Tomato1687.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato Early blight leaf
+train/Tomato Early blight leaf/MPC105550.jpg.rendition.largest.ss.jpg,same/near-same image appears with a different label: Tomato Early blight leaf | Tomato Septoria leaf spot
+train/Tomato Early blight leaf/b54d0e40027ff5e90e8ba7e1e9abf9bd--garden-guide-garden-ideas.jpg,same/near-same image appears with a different label: Tomato Early blight leaf | Tomato Septoria leaf spot
+train/Tomato Early blight leaf/early-blight-closeup-sm.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato Early blight leaf
+train/Tomato Early blight leaf/earlyblightpotato.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato Early blight leaf
+train/Tomato Early blight leaf/p1020084s.jpg,same/near-same image appears with a different label: Tomato Early blight leaf | Tomato leaf late blight
+train/Tomato Early blight leaf/tomatoblight.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato Early blight leaf
+train/Tomato Septoria leaf spot/MPC105550.jpg.rendition.largest.550.jpg,same/near-same image appears with a different label: Tomato Early blight leaf | Tomato Septoria leaf spot
+train/Tomato Septoria leaf spot/Sept9-300x225.jpg,same/near-same image appears with a different label: Tomato Septoria leaf spot | Tomato leaf bacterial spot
+train/Tomato Septoria leaf spot/Tomato%20bacterial%20spot%20closeup-050S.JPG.jpg,same/near-same image appears with a different label: Tomato Septoria leaf spot | Tomato leaf bacterial spot
+train/Tomato Septoria leaf spot/b54d0e40027ff5e90e8ba7e1e9abf9bd.jpg,same/near-same image appears with a different label: Tomato Early blight leaf | Tomato Septoria leaf spot
+train/Tomato Septoria leaf spot/caf212ccf4696675469a0beaa9e57213.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato Septoria leaf spot
+train/Tomato Septoria leaf spot/tomato-blight-treatment-blight.jpg,same/near-same image appears with a different label: Bell_pepper leaf spot | Tomato Septoria leaf spot
+train/Tomato Septoria leaf spot/tomato_V8.jpg,same/near-same image appears with a different label: Tomato Septoria leaf spot | Tomato leaf bacterial spot
+train/Tomato leaf bacterial spot/FS547-4-big.jpg,same/near-same image appears with a different label: Tomato Septoria leaf spot | Tomato leaf bacterial spot
+train/Tomato leaf bacterial spot/RyBx7MH.jpg,same/near-same image appears with a different label: Tomato Septoria leaf spot | Tomato leaf bacterial spot
+train/Tomato leaf late blight/IMG_5813.jpg,same/near-same image appears with a different label: Potato leaf late blight | Tomato leaf late blight
+train/Tomato leaf late blight/LBleaf2INIA_0.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato leaf late blight
+train/Tomato leaf late blight/Pest2369.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato leaf late blight
+train/Tomato leaf late blight/a7710b5901ba1f8e9759ef7576cd9f09.jpg,same/near-same image appears with a different label: Potato leaf early blight | Tomato leaf late blight
+train/Tomato leaf late blight/symptoms_of_late_blight_0.jpg,same/near-same image appears with a different label: Potato leaf late blight | Tomato leaf late blight
+train/Tomato leaf late blight/tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0.jpg,same/near-same image appears with a different label: Potato leaf early blight | Potato leaf late blight | Tomato leaf late blight
+train/Tomato leaf late blight/tomato_late-blight_04_zoom.jpg,same/near-same image appears with a different label: Tomato Early blight leaf | Tomato leaf late blight
+train/Tomato leaf mosaic virus/ab40cce958c60d8b6e0ec2e4fdb8f526.jpg,same/near-same image appears with a different label: Tomato leaf mosaic virus | Tomato leaf yellow virus
+train/Tomato leaf yellow virus/Tomato2.jpg,same/near-same image appears with a different label: Tomato leaf mosaic virus | Tomato leaf yellow virus
+train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-disease.jpg,same/near-same image appears with a different label: Tomato leaf yellow virus | Tomato mold leaf
+train/Tomato mold leaf/tylc.jpg,same/near-same image appears with a different label: Tomato leaf yellow virus | Tomato mold leaf

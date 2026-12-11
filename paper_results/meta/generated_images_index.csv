@@ -1,0 +1,189 @@
+folder,dataset,replicate,generator,chain,generation,n_images,meaning
+generated_images/pd/r0/ds8/root/S1,pd,r0,ds8,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pd/r0/dsxl/root/S1,pd,r0,dsxl,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pd/r0/rv51/ga30/S2,pd,r0,rv51,ga30,2,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/rv51/ga30/S3,pd,r0,rv51,ga30,3,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/rv51/ga30/S4,pd,r0,rv51,ga30,4,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/rv51/ga30/S5,pd,r0,rv51,ga30,5,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/rv51/gs/S2,pd,r0,rv51,gs,2,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r0/rv51/gs/S3,pd,r0,rv51,gs,3,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r0/rv51/gs/S4,pd,r0,rv51,gs,4,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r0/rv51/gs/S5,pd,r0,rv51,gs,5,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r0/rv51/nr/S2,pd,r0,rv51,nr,2,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r0/rv51/nr/S3,pd,r0,rv51,nr,3,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r0/rv51/nr/S4,pd,r0,rv51,nr,4,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r0/rv51/nr/S5,pd,r0,rv51,nr,5,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r0/rv51/root/S1,pd,r0,rv51,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pd/r0/rvxl4/root/S1,pd,r0,rvxl4,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pd/r0/sd15/acc/S2,pd,r0,sd15,acc,2,500,ACC chain: generator retrained on real + all earlier synthetic images
+generated_images/pd/r0/sd15/acc/S3,pd,r0,sd15,acc,3,500,ACC chain: generator retrained on real + all earlier synthetic images
+generated_images/pd/r0/sd15/acc/S4,pd,r0,sd15,acc,4,500,ACC chain: generator retrained on real + all earlier synthetic images
+generated_images/pd/r0/sd15/acc/S5,pd,r0,sd15,acc,5,500,ACC chain: generator retrained on real + all earlier synthetic images
+generated_images/pd/r0/sd15/ga10/S2,pd,r0,sd15,ga10,2,500,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga10/S3,pd,r0,sd15,ga10,3,500,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga10/S4,pd,r0,sd15,ga10,4,500,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga10/S5,pd,r0,sd15,ga10,5,500,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga20/S2,pd,r0,sd15,ga20,2,500,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga20/S3,pd,r0,sd15,ga20,3,500,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga20/S4,pd,r0,sd15,ga20,4,500,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga20/S5,pd,r0,sd15,ga20,5,500,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga30/S2,pd,r0,sd15,ga30,2,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga30/S3,pd,r0,sd15,ga30,3,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga30/S4,pd,r0,sd15,ga30,4,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga30/S5,pd,r0,sd15,ga30,5,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga5/S2,pd,r0,sd15,ga5,2,500,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga5/S3,pd,r0,sd15,ga5,3,500,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga5/S4,pd,r0,sd15,ga5,4,500,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/ga5/S5,pd,r0,sd15,ga5,5,500,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd15/gs/S2,pd,r0,sd15,gs,2,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r0/sd15/gs/S3,pd,r0,sd15,gs,3,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r0/sd15/gs/S4,pd,r0,sd15,gs,4,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r0/sd15/gs/S5,pd,r0,sd15,gs,5,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r0/sd15/nr/S2,pd,r0,sd15,nr,2,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r0/sd15/nr/S3,pd,r0,sd15,nr,3,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r0/sd15/nr/S4,pd,r0,sd15,nr,4,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r0/sd15/nr/S5,pd,r0,sd15,nr,5,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r0/sd15/root/S1,pd,r0,sd15,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pd/r0/sd21b/ga30/S2,pd,r0,sd21b,ga30,2,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd21b/ga30/S3,pd,r0,sd21b,ga30,3,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd21b/ga30/S4,pd,r0,sd21b,ga30,4,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd21b/ga30/S5,pd,r0,sd21b,ga30,5,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r0/sd21b/gs/S2,pd,r0,sd21b,gs,2,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r0/sd21b/gs/S3,pd,r0,sd21b,gs,3,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r0/sd21b/gs/S4,pd,r0,sd21b,gs,4,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r0/sd21b/gs/S5,pd,r0,sd21b,gs,5,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r0/sd21b/root/S1,pd,r0,sd21b,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pd/r0/sdxl/root/S1,pd,r0,sdxl,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pd/r1/rv51/ga30/S2,pd,r1,rv51,ga30,2,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/rv51/ga30/S3,pd,r1,rv51,ga30,3,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/rv51/ga30/S4,pd,r1,rv51,ga30,4,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/rv51/ga30/S5,pd,r1,rv51,ga30,5,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/rv51/gs/S2,pd,r1,rv51,gs,2,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r1/rv51/gs/S3,pd,r1,rv51,gs,3,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r1/rv51/gs/S4,pd,r1,rv51,gs,4,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r1/rv51/gs/S5,pd,r1,rv51,gs,5,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r1/rv51/root/S1,pd,r1,rv51,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pd/r1/sd15/acc/S2,pd,r1,sd15,acc,2,500,ACC chain: generator retrained on real + all earlier synthetic images
+generated_images/pd/r1/sd15/acc/S3,pd,r1,sd15,acc,3,500,ACC chain: generator retrained on real + all earlier synthetic images
+generated_images/pd/r1/sd15/acc/S4,pd,r1,sd15,acc,4,500,ACC chain: generator retrained on real + all earlier synthetic images
+generated_images/pd/r1/sd15/acc/S5,pd,r1,sd15,acc,5,500,ACC chain: generator retrained on real + all earlier synthetic images
+generated_images/pd/r1/sd15/ga10/S2,pd,r1,sd15,ga10,2,500,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga10/S3,pd,r1,sd15,ga10,3,500,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga10/S4,pd,r1,sd15,ga10,4,500,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga10/S5,pd,r1,sd15,ga10,5,500,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga20/S2,pd,r1,sd15,ga20,2,500,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga20/S3,pd,r1,sd15,ga20,3,500,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga20/S4,pd,r1,sd15,ga20,4,500,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga20/S5,pd,r1,sd15,ga20,5,500,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga30/S2,pd,r1,sd15,ga30,2,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga30/S3,pd,r1,sd15,ga30,3,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga30/S4,pd,r1,sd15,ga30,4,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga30/S5,pd,r1,sd15,ga30,5,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga5/S2,pd,r1,sd15,ga5,2,500,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga5/S3,pd,r1,sd15,ga5,3,500,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga5/S4,pd,r1,sd15,ga5,4,500,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/ga5/S5,pd,r1,sd15,ga5,5,500,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd15/gs/S2,pd,r1,sd15,gs,2,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r1/sd15/gs/S3,pd,r1,sd15,gs,3,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r1/sd15/gs/S4,pd,r1,sd15,gs,4,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r1/sd15/gs/S5,pd,r1,sd15,gs,5,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r1/sd15/nr/S2,pd,r1,sd15,nr,2,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r1/sd15/nr/S3,pd,r1,sd15,nr,3,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r1/sd15/nr/S4,pd,r1,sd15,nr,4,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r1/sd15/nr/S5,pd,r1,sd15,nr,5,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r1/sd15/root/S1,pd,r1,sd15,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pd/r1/sd21b/ga30/S2,pd,r1,sd21b,ga30,2,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd21b/ga30/S3,pd,r1,sd21b,ga30,3,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd21b/ga30/S4,pd,r1,sd21b,ga30,4,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd21b/ga30/S5,pd,r1,sd21b,ga30,5,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r1/sd21b/gs/S2,pd,r1,sd21b,gs,2,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r1/sd21b/gs/S3,pd,r1,sd21b,gs,3,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r1/sd21b/gs/S4,pd,r1,sd21b,gs,4,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r1/sd21b/gs/S5,pd,r1,sd21b,gs,5,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r1/sd21b/root/S1,pd,r1,sd21b,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pd/r2/rv51/ga30/S2,pd,r2,rv51,ga30,2,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/rv51/ga30/S3,pd,r2,rv51,ga30,3,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/rv51/ga30/S4,pd,r2,rv51,ga30,4,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/rv51/ga30/S5,pd,r2,rv51,ga30,5,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/rv51/gs/S2,pd,r2,rv51,gs,2,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r2/rv51/gs/S3,pd,r2,rv51,gs,3,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r2/rv51/gs/S4,pd,r2,rv51,gs,4,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r2/rv51/gs/S5,pd,r2,rv51,gs,5,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r2/rv51/root/S1,pd,r2,rv51,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pd/r2/sd15/acc/S2,pd,r2,sd15,acc,2,500,ACC chain: generator retrained on real + all earlier synthetic images
+generated_images/pd/r2/sd15/acc/S3,pd,r2,sd15,acc,3,500,ACC chain: generator retrained on real + all earlier synthetic images
+generated_images/pd/r2/sd15/acc/S4,pd,r2,sd15,acc,4,500,ACC chain: generator retrained on real + all earlier synthetic images
+generated_images/pd/r2/sd15/acc/S5,pd,r2,sd15,acc,5,500,ACC chain: generator retrained on real + all earlier synthetic images
+generated_images/pd/r2/sd15/ga10/S2,pd,r2,sd15,ga10,2,500,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga10/S3,pd,r2,sd15,ga10,3,500,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga10/S4,pd,r2,sd15,ga10,4,500,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga10/S5,pd,r2,sd15,ga10,5,500,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga20/S2,pd,r2,sd15,ga20,2,500,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga20/S3,pd,r2,sd15,ga20,3,500,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga20/S4,pd,r2,sd15,ga20,4,500,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga20/S5,pd,r2,sd15,ga20,5,500,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga30/S2,pd,r2,sd15,ga30,2,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga30/S3,pd,r2,sd15,ga30,3,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga30/S4,pd,r2,sd15,ga30,4,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga30/S5,pd,r2,sd15,ga30,5,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga5/S2,pd,r2,sd15,ga5,2,500,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga5/S3,pd,r2,sd15,ga5,3,500,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga5/S4,pd,r2,sd15,ga5,4,500,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/ga5/S5,pd,r2,sd15,ga5,5,500,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd15/gs/S2,pd,r2,sd15,gs,2,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r2/sd15/gs/S3,pd,r2,sd15,gs,3,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r2/sd15/gs/S4,pd,r2,sd15,gs,4,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r2/sd15/gs/S5,pd,r2,sd15,gs,5,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r2/sd15/nr/S2,pd,r2,sd15,nr,2,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r2/sd15/nr/S3,pd,r2,sd15,nr,3,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r2/sd15/nr/S4,pd,r2,sd15,nr,4,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r2/sd15/nr/S5,pd,r2,sd15,nr,5,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pd/r2/sd15/root/S1,pd,r2,sd15,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pd/r2/sd21b/ga30/S2,pd,r2,sd21b,ga30,2,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd21b/ga30/S3,pd,r2,sd21b,ga30,3,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd21b/ga30/S4,pd,r2,sd21b,ga30,4,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd21b/ga30/S5,pd,r2,sd21b,ga30,5,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pd/r2/sd21b/gs/S2,pd,r2,sd21b,gs,2,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r2/sd21b/gs/S3,pd,r2,sd21b,gs,3,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r2/sd21b/gs/S4,pd,r2,sd21b,gs,4,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r2/sd21b/gs/S5,pd,r2,sd21b,gs,5,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pd/r2/sd21b/root/S1,pd,r2,sd21b,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pv/r0/sd15/ga30/S2,pv,r0,sd15,ga30,2,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pv/r0/sd15/ga30/S3,pv,r0,sd15,ga30,3,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pv/r0/sd15/ga30/S4,pv,r0,sd15,ga30,4,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pv/r0/sd15/ga30/S5,pv,r0,sd15,ga30,5,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pv/r0/sd15/gs/S2,pv,r0,sd15,gs,2,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pv/r0/sd15/gs/S3,pv,r0,sd15,gs,3,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pv/r0/sd15/gs/S4,pv,r0,sd15,gs,4,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pv/r0/sd15/gs/S5,pv,r0,sd15,gs,5,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pv/r0/sd15/nr/S2,pv,r0,sd15,nr,2,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pv/r0/sd15/nr/S3,pv,r0,sd15,nr,3,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pv/r0/sd15/nr/S4,pv,r0,sd15,nr,4,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pv/r0/sd15/nr/S5,pv,r0,sd15,nr,5,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pv/r0/sd15/root/S1,pv,r0,sd15,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pv/r1/sd15/ga30/S2,pv,r1,sd15,ga30,2,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pv/r1/sd15/ga30/S3,pv,r1,sd15,ga30,3,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pv/r1/sd15/ga30/S4,pv,r1,sd15,ga30,4,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pv/r1/sd15/ga30/S5,pv,r1,sd15,ga30,5,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pv/r1/sd15/gs/S2,pv,r1,sd15,gs,2,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pv/r1/sd15/gs/S3,pv,r1,sd15,gs,3,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pv/r1/sd15/gs/S4,pv,r1,sd15,gs,4,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pv/r1/sd15/gs/S5,pv,r1,sd15,gs,5,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pv/r1/sd15/nr/S2,pv,r1,sd15,nr,2,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pv/r1/sd15/nr/S3,pv,r1,sd15,nr,3,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pv/r1/sd15/nr/S4,pv,r1,sd15,nr,4,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pv/r1/sd15/nr/S5,pv,r1,sd15,nr,5,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pv/r1/sd15/root/S1,pv,r1,sd15,root,1,500,generation 1 (shared start: generator trained on real seeds)
+generated_images/pv/r2/sd15/ga30/S2,pv,r2,sd15,ga30,2,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pv/r2/sd15/ga30/S3,pv,r2,sd15,ga30,3,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pv/r2/sd15/ga30/S4,pv,r2,sd15,ga30,4,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pv/r2/sd15/ga30/S5,pv,r2,sd15,ga30,5,500,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+generated_images/pv/r2/sd15/gs/S2,pv,r2,sd15,gs,2,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pv/r2/sd15/gs/S3,pv,r2,sd15,gs,3,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pv/r2/sd15/gs/S4,pv,r2,sd15,gs,4,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pv/r2/sd15/gs/S5,pv,r2,sd15,gs,5,500,arm A/C chain: generator retrained on synthetic images only
+generated_images/pv/r2/sd15/nr/S2,pv,r2,sd15,nr,2,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pv/r2/sd15/nr/S3,pv,r2,sd15,nr,3,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pv/r2/sd15/nr/S4,pv,r2,sd15,nr,4,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pv/r2/sd15/nr/S5,pv,r2,sd15,nr,5,500,no-recursion control: new samples from the generation-0 generator
+generated_images/pv/r2/sd15/root/S1,pv,r2,sd15,root,1,500,generation 1 (shared start: generator trained on real seeds)

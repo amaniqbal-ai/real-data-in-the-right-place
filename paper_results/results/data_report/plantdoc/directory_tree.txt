@@ -1,0 +1,58 @@
+   2581 files  .
+    236 files  test
+     10 files  test/Apple Scab Leaf
+      9 files  test/Apple leaf
+     10 files  test/Apple rust leaf
+      8 files  test/Bell_pepper leaf
+      9 files  test/Bell_pepper leaf spot
+     11 files  test/Blueberry leaf
+     10 files  test/Cherry leaf
+      4 files  test/Corn Gray leaf spot
+     12 files  test/Corn leaf blight
+     10 files  test/Corn rust leaf
+      9 files  test/Peach leaf
+      8 files  test/Potato leaf early blight
+      8 files  test/Potato leaf late blight
+      7 files  test/Raspberry leaf
+      8 files  test/Soyabean leaf
+      6 files  test/Squash Powdery mildew leaf
+      8 files  test/Strawberry leaf
+      9 files  test/Tomato Early blight leaf
+     11 files  test/Tomato Septoria leaf spot
+      8 files  test/Tomato leaf
+      9 files  test/Tomato leaf bacterial spot
+     10 files  test/Tomato leaf late blight
+     10 files  test/Tomato leaf mosaic virus
+      6 files  test/Tomato leaf yellow virus
+      6 files  test/Tomato mold leaf
+     12 files  test/grape leaf
+      8 files  test/grape leaf black rot
+   2342 files  train
+     83 files  train/Apple Scab Leaf
+     82 files  train/Apple leaf
+     79 files  train/Apple rust leaf
+     53 files  train/Bell_pepper leaf
+     62 files  train/Bell_pepper leaf spot
+    106 files  train/Blueberry leaf
+     47 files  train/Cherry leaf
+     64 files  train/Corn Gray leaf spot
+    180 files  train/Corn leaf blight
+    106 files  train/Corn rust leaf
+    103 files  train/Peach leaf
+    109 files  train/Potato leaf early blight
+     97 files  train/Potato leaf late blight
+    112 files  train/Raspberry leaf
+     57 files  train/Soyabean leaf
+    124 files  train/Squash Powdery mildew leaf
+     88 files  train/Strawberry leaf
+     79 files  train/Tomato Early blight leaf
+    140 files  train/Tomato Septoria leaf spot
+     55 files  train/Tomato leaf
+    101 files  train/Tomato leaf bacterial spot
+    101 files  train/Tomato leaf late blight
+     44 files  train/Tomato leaf mosaic virus
+     70 files  train/Tomato leaf yellow virus
+     85 files  train/Tomato mold leaf
+      2 files  train/Tomato two spotted spider mites leaf
+     57 files  train/grape leaf
+     56 files  train/grape leaf black rot

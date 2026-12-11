@@ -1,0 +1,24 @@
+[
+  {
+    "name": "sd15",
+    "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "family": "sd",
+    "resolution": 512
+  },
+  {
+    "name": "rv51",
+    "repo": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "family": "sd",
+    "resolution": 512
+  },
+  {
+    "name": "sd21b",
+    "repo": [
+      "stabilityai/stable-diffusion-2-1-base",
+      "sd-legacy/stable-diffusion-2-1-base",
+      "Manojb/stable-diffusion-2-1-base"
+    ],
+    "family": "sd",
+    "resolution": 512
+  }
+]

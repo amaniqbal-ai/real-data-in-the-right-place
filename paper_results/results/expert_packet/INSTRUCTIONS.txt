@@ -1,0 +1,17 @@
+Thank you for rating these leaf images.
+
+Some images are real photographs and some were made by an AI image generator.
+Please do not try to find out which is which from file names or dates; rate only what you see.
+
+For each image in the images/ folder, fill one row in rating_form.csv:
+  disease_you_see         - one of the names below, or 'unclear'
+  symptoms_realistic_1to5 - 1 = not realistic at all, 5 = fully realistic disease symptoms
+  real_or_ai              - 'real', 'ai' or 'unsure'
+  comments                - optional
+
+Possible diseases:
+  - Corn rust leaf
+  - Tomato leaf yellow virus
+  - grape leaf black rot
+  - Squash Powdery mildew leaf
+  - Apple rust leaf

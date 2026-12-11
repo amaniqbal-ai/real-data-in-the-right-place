@@ -1,0 +1,12 @@
+{
+  "jobs": 3146,
+  "by_kind": {
+    "download": 8,
+    "clf": 2604,
+    "realfeat": 6,
+    "lora": 160,
+    "sample": 184,
+    "metrics": 184
+  },
+  "classifier_conditions": 2901
+}

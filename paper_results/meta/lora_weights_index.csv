@@ -1,0 +1,169 @@
+folder,dataset,replicate,generator,chain,trained_for_generation,meaning
+lora_weights/pd/r0/ds8/root/L0,pd,r0,ds8,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pd/r0/dsxl/root/L0,pd,r0,dsxl,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pd/r0/rv51/acc/L1,pd,r0,rv51,acc,2,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r0/rv51/ga10/L1,pd,r0,rv51,ga10,2,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/rv51/ga20/L1,pd,r0,rv51,ga20,2,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/rv51/ga30/L1,pd,r0,rv51,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/rv51/ga30/L2,pd,r0,rv51,ga30,3,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/rv51/ga30/L3,pd,r0,rv51,ga30,4,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/rv51/ga30/L4,pd,r0,rv51,ga30,5,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/rv51/ga5/L1,pd,r0,rv51,ga5,2,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/rv51/gs/L1,pd,r0,rv51,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/rv51/gs/L2,pd,r0,rv51,gs,3,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/rv51/gs/L3,pd,r0,rv51,gs,4,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/rv51/gs/L4,pd,r0,rv51,gs,5,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/rv51/root/L0,pd,r0,rv51,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pd/r0/rvxl4/ga30/L1,pd,r0,rvxl4,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/rvxl4/gs/L1,pd,r0,rvxl4,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/rvxl4/root/L0,pd,r0,rvxl4,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pd/r0/sd15/acc/L1,pd,r0,sd15,acc,2,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r0/sd15/acc/L2,pd,r0,sd15,acc,3,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r0/sd15/acc/L3,pd,r0,sd15,acc,4,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r0/sd15/acc/L4,pd,r0,sd15,acc,5,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r0/sd15/ga10/L1,pd,r0,sd15,ga10,2,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga10/L2,pd,r0,sd15,ga10,3,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga10/L3,pd,r0,sd15,ga10,4,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga10/L4,pd,r0,sd15,ga10,5,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga20/L1,pd,r0,sd15,ga20,2,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga20/L2,pd,r0,sd15,ga20,3,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga20/L3,pd,r0,sd15,ga20,4,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga20/L4,pd,r0,sd15,ga20,5,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga30/L1,pd,r0,sd15,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga30/L2,pd,r0,sd15,ga30,3,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga30/L3,pd,r0,sd15,ga30,4,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga30/L4,pd,r0,sd15,ga30,5,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga5/L1,pd,r0,sd15,ga5,2,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga5/L2,pd,r0,sd15,ga5,3,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga5/L3,pd,r0,sd15,ga5,4,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/ga5/L4,pd,r0,sd15,ga5,5,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd15/gs/L1,pd,r0,sd15,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/sd15/gs/L2,pd,r0,sd15,gs,3,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/sd15/gs/L3,pd,r0,sd15,gs,4,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/sd15/gs/L4,pd,r0,sd15,gs,5,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/sd15/root/L0,pd,r0,sd15,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pd/r0/sd21b/ga30/L1,pd,r0,sd21b,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd21b/ga30/L2,pd,r0,sd21b,ga30,3,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd21b/ga30/L3,pd,r0,sd21b,ga30,4,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd21b/ga30/L4,pd,r0,sd21b,ga30,5,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sd21b/gs/L1,pd,r0,sd21b,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/sd21b/gs/L2,pd,r0,sd21b,gs,3,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/sd21b/gs/L3,pd,r0,sd21b,gs,4,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/sd21b/gs/L4,pd,r0,sd21b,gs,5,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r0/sd21b/root/L0,pd,r0,sd21b,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pd/r0/sdxl/ga30/L1,pd,r0,sdxl,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r0/sdxl/root/L0,pd,r0,sdxl,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pd/r1/rv51/ga30/L1,pd,r1,rv51,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/rv51/ga30/L2,pd,r1,rv51,ga30,3,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/rv51/ga30/L3,pd,r1,rv51,ga30,4,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/rv51/ga30/L4,pd,r1,rv51,ga30,5,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/rv51/gs/L1,pd,r1,rv51,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r1/rv51/gs/L2,pd,r1,rv51,gs,3,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r1/rv51/gs/L3,pd,r1,rv51,gs,4,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r1/rv51/gs/L4,pd,r1,rv51,gs,5,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r1/rv51/root/L0,pd,r1,rv51,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pd/r1/sd15/acc/L1,pd,r1,sd15,acc,2,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r1/sd15/acc/L2,pd,r1,sd15,acc,3,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r1/sd15/acc/L3,pd,r1,sd15,acc,4,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r1/sd15/acc/L4,pd,r1,sd15,acc,5,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r1/sd15/ga10/L1,pd,r1,sd15,ga10,2,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga10/L2,pd,r1,sd15,ga10,3,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga10/L3,pd,r1,sd15,ga10,4,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga10/L4,pd,r1,sd15,ga10,5,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga20/L1,pd,r1,sd15,ga20,2,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga20/L2,pd,r1,sd15,ga20,3,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga20/L3,pd,r1,sd15,ga20,4,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga20/L4,pd,r1,sd15,ga20,5,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga30/L1,pd,r1,sd15,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga30/L2,pd,r1,sd15,ga30,3,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga30/L3,pd,r1,sd15,ga30,4,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga30/L4,pd,r1,sd15,ga30,5,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga5/L1,pd,r1,sd15,ga5,2,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga5/L2,pd,r1,sd15,ga5,3,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga5/L3,pd,r1,sd15,ga5,4,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/ga5/L4,pd,r1,sd15,ga5,5,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd15/gs/L1,pd,r1,sd15,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r1/sd15/gs/L2,pd,r1,sd15,gs,3,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r1/sd15/gs/L3,pd,r1,sd15,gs,4,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r1/sd15/gs/L4,pd,r1,sd15,gs,5,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r1/sd15/root/L0,pd,r1,sd15,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pd/r1/sd21b/ga30/L1,pd,r1,sd21b,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd21b/ga30/L2,pd,r1,sd21b,ga30,3,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd21b/ga30/L3,pd,r1,sd21b,ga30,4,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd21b/ga30/L4,pd,r1,sd21b,ga30,5,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r1/sd21b/gs/L1,pd,r1,sd21b,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r1/sd21b/gs/L2,pd,r1,sd21b,gs,3,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r1/sd21b/gs/L3,pd,r1,sd21b,gs,4,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r1/sd21b/gs/L4,pd,r1,sd21b,gs,5,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r1/sd21b/root/L0,pd,r1,sd21b,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pd/r2/rv51/ga30/L1,pd,r2,rv51,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/rv51/ga30/L2,pd,r2,rv51,ga30,3,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/rv51/ga30/L3,pd,r2,rv51,ga30,4,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/rv51/ga30/L4,pd,r2,rv51,ga30,5,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/rv51/gs/L1,pd,r2,rv51,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r2/rv51/gs/L2,pd,r2,rv51,gs,3,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r2/rv51/gs/L3,pd,r2,rv51,gs,4,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r2/rv51/gs/L4,pd,r2,rv51,gs,5,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r2/rv51/root/L0,pd,r2,rv51,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pd/r2/sd15/acc/L1,pd,r2,sd15,acc,2,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r2/sd15/acc/L2,pd,r2,sd15,acc,3,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r2/sd15/acc/L3,pd,r2,sd15,acc,4,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r2/sd15/acc/L4,pd,r2,sd15,acc,5,ACC chain: generator retrained on real + all earlier synthetic images
+lora_weights/pd/r2/sd15/ga10/L1,pd,r2,sd15,ga10,2,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga10/L2,pd,r2,sd15,ga10,3,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga10/L3,pd,r2,sd15,ga10,4,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga10/L4,pd,r2,sd15,ga10,5,real-anchored chain: generator retrained on 10 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga20/L1,pd,r2,sd15,ga20,2,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga20/L2,pd,r2,sd15,ga20,3,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga20/L3,pd,r2,sd15,ga20,4,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga20/L4,pd,r2,sd15,ga20,5,real-anchored chain: generator retrained on 20 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga30/L1,pd,r2,sd15,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga30/L2,pd,r2,sd15,ga30,3,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga30/L3,pd,r2,sd15,ga30,4,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga30/L4,pd,r2,sd15,ga30,5,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga5/L1,pd,r2,sd15,ga5,2,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga5/L2,pd,r2,sd15,ga5,3,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga5/L3,pd,r2,sd15,ga5,4,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/ga5/L4,pd,r2,sd15,ga5,5,real-anchored chain: generator retrained on 5 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd15/gs/L1,pd,r2,sd15,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r2/sd15/gs/L2,pd,r2,sd15,gs,3,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r2/sd15/gs/L3,pd,r2,sd15,gs,4,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r2/sd15/gs/L4,pd,r2,sd15,gs,5,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r2/sd15/root/L0,pd,r2,sd15,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pd/r2/sd21b/ga30/L1,pd,r2,sd21b,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd21b/ga30/L2,pd,r2,sd21b,ga30,3,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd21b/ga30/L3,pd,r2,sd21b,ga30,4,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd21b/ga30/L4,pd,r2,sd21b,ga30,5,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pd/r2/sd21b/gs/L1,pd,r2,sd21b,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r2/sd21b/gs/L2,pd,r2,sd21b,gs,3,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r2/sd21b/gs/L3,pd,r2,sd21b,gs,4,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r2/sd21b/gs/L4,pd,r2,sd21b,gs,5,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pd/r2/sd21b/root/L0,pd,r2,sd21b,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pv/r0/rv51/root/L0,pv,r0,rv51,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pv/r0/sd15/ga30/L1,pv,r0,sd15,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pv/r0/sd15/ga30/L2,pv,r0,sd15,ga30,3,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pv/r0/sd15/ga30/L3,pv,r0,sd15,ga30,4,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pv/r0/sd15/ga30/L4,pv,r0,sd15,ga30,5,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pv/r0/sd15/gs/L1,pv,r0,sd15,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pv/r0/sd15/gs/L2,pv,r0,sd15,gs,3,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pv/r0/sd15/gs/L3,pv,r0,sd15,gs,4,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pv/r0/sd15/gs/L4,pv,r0,sd15,gs,5,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pv/r0/sd15/root/L0,pv,r0,sd15,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pv/r1/sd15/ga30/L1,pv,r1,sd15,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pv/r1/sd15/ga30/L2,pv,r1,sd15,ga30,3,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pv/r1/sd15/ga30/L3,pv,r1,sd15,ga30,4,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pv/r1/sd15/ga30/L4,pv,r1,sd15,ga30,5,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pv/r1/sd15/gs/L1,pv,r1,sd15,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pv/r1/sd15/gs/L2,pv,r1,sd15,gs,3,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pv/r1/sd15/gs/L3,pv,r1,sd15,gs,4,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pv/r1/sd15/gs/L4,pv,r1,sd15,gs,5,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pv/r1/sd15/root/L0,pv,r1,sd15,root,1,generation-0 LoRA (real seeds only)
+lora_weights/pv/r2/sd15/ga30/L1,pv,r2,sd15,ga30,2,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pv/r2/sd15/ga30/L2,pv,r2,sd15,ga30,3,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pv/r2/sd15/ga30/L3,pv,r2,sd15,ga30,4,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pv/r2/sd15/ga30/L4,pv,r2,sd15,ga30,5,real-anchored chain: generator retrained on 30 real + synthetic images (arm B/D or sweep)
+lora_weights/pv/r2/sd15/gs/L1,pv,r2,sd15,gs,2,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pv/r2/sd15/gs/L2,pv,r2,sd15,gs,3,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pv/r2/sd15/gs/L3,pv,r2,sd15,gs,4,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pv/r2/sd15/gs/L4,pv,r2,sd15,gs,5,arm A/C chain: generator retrained on synthetic images only
+lora_weights/pv/r2/sd15/root/L0,pv,r2,sd15,root,1,generation-0 LoRA (real seeds only)
