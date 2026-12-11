@@ -1,0 +1,8 @@
+# Optional phone notifications. Copy this file to notify.txt and fill in a topic.
+# Install the free "ntfy" app, tap "+", and subscribe to the same topic name.
+# Use a long, hard-to-guess name: anyone who knows it can read the messages.
+ntfy_topic=CHANGE-ME
+
+# Optional: Telegram (create a bot with @BotFather, then fill both lines)
+# telegram_token=
+# telegram_chat_id=

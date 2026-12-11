@@ -1,0 +1,14 @@
+# run data and local setup
+work/
+tools/
+datasets/
+paper_outputs/
+.venv/
+__pycache__/
+*.pyc
+
+# private settings - never commit
+rclone.conf
+notify.txt
+config_override.json
+*.zip

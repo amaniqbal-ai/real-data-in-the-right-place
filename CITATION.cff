@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Real data in the right place: recursive generative augmentation and rare disease recognition in fruit and horticultural crops"
+authors:
+  - family-names: Sayyed
+    given-names: Ali
+  - family-names: Jan
+    given-names: Bilal
+  - family-names: Jan
+    given-names: Qasim
+  - family-names: Iqbal
+    given-names: Aman
+  - family-names: Anwar
+    given-names: Hafeez
+  - family-names: Ahmad
+    given-names: Jamil
+version: 2.1.1
+date-released: 2026-12-11
+license: MIT
